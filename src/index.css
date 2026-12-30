@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-script: "Dancing Script", cursive;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --color-cocoa: #4A2C2A;
+  --color-cocoa-dark: #3B1D16;
+  --color-cream: #FAF6EC;
+  --color-cream-card: #FFFFFF;
+  --color-rose: #E87A90;
+  --color-gold: #D4A359;
+  --color-veg: #1E8E3E;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F8F4E9;
+  color: var(--color-cocoa);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.loyalty-card-bg {
+  background-color: #543731;
+  background-image:
+    radial-gradient(circle at 18% 22%, rgba(212, 163, 89, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 82% 78%, rgba(232, 122, 144, 0.16) 0%, transparent 45%);
+}
+
+.loyalty-front-bg {
+  background: linear-gradient(135deg, #F6DFC2 0%, #FFF7EC 52%, #F3E5D5 100%);
+}
+
+/* 3D Card Flip & Tilt Utilities */
+.perspective-1000 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.choco-3d {
+  background: linear-gradient(145deg, #6B3E31 0%, #3E2018 55%, #26120D 100%);
+  box-shadow:
+    inset 2px 2px 4px rgba(255, 220, 195, 0.28),
+    inset -3px -3px 6px rgba(15, 6, 4, 0.65),
+    0 14px 24px -6px rgba(59, 35, 32, 0.35);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
